@@ -1,0 +1,55 @@
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff;
+        text-align: center;
+    }
+
+    .logo img {
+        margin-top: 120px;
+        width: 450px; /* puedes ajustar el tamaño */
+    }
+
+    .caja {
+        margin-top: 30px;
+    }
+
+    .buscando {
+        width: 550px;
+        height: 45px;
+        border-radius: 25px;
+        padding: 0 20px;
+        font-size: 16px;
+        border: 1px solid black; /* cambiado, ya no usa #ccc */
+    }
+
+    .buttons {
+        margin-top: 30px;
+    }
+
+    .buttons button {
+        padding: 10px 20px;
+        margin: 5px;
+        background-color: #f8f9fa;
+        border: 1px solid black; /* cambiado también */
+        border-radius: 4px;
+        font-size: 14px;
+        cursor: pointer;
+    }       
+    .caja {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.buscando {
+    width: 600px;
+    height: 45px;
+    border-radius: 25px;
+    padding: 0 110px 0 20px; /* espacio a la derecha para iconos */
+    font-size: 16px;
+    border: 1px solid black;
+}
+
+

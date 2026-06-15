@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Pablo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/index.js"></script> 
+
+</head>
+    
+<body>
+
+<header class="cabecera">
+    <div class="presentacion">
+        <h1>Hola, soy Pablo</h1>
+    </div>
+    <nav>
+        <ul class="menu">
+            <li><a href="#inicio">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="inicio">
+    <section class="bloque">
+        <h2>Sobre mí</h2>
+        <p>Estudiante de programación enfocado en desarrollo web.</p>
+    </section>
+
+    <section id="habilidades" class="bloque">
+        <h2>Habilidades</h2>
+        </section>
+
+    <section id="proyectos" class="bloque">
+        <h2>Proyectos</h2>
+        <div class="proyecto">
+            <img src="media/img/avatar.jpg" alt="Avatar">
+            <h3>Portfolio personal</h3>
+        </div>
+    </section>
+
+    <section id="contacto" class="bloque">
+        <h2>Contacto</h2>
+        <form id="formContacto" action="procesar.php" method="POST">
+            <input type="text" name="nombre" id="nombre" placeholder="Nombre" required>
+            <input type="email" name="email" id="email" placeholder="Email" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>

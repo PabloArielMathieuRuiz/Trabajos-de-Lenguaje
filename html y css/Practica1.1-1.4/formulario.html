@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <!-- Titulo -->
+        <h1>LMSGI - Práctica - Formulario</h1>
+        
+        <section>
+            <h3>Mapa WEP</h3>
+            <br>
+            <!-- Referencia a otras paginas -->
+            <a href="home.html">Home |</a>
+            <a href="tablas.html">Listado |</a>
+            <a href="formulario.html">Formulario |</a>
+            <a href="how_to.html">How_To |</a>
+        </section>
+        <br><br>
+
+        <section>
+
+            <form action="formulario.html">
+
+                <fieldset>
+                    <legend>Datos Personales</legend>
+
+                    <label for="Nombre">Nombre</label><input type="text" name="Nombre">
+                    <br><br>
+                    <label for="Apellidos">Apellidos</label><input type="text" name="Apellidos">
+                    <br><br>
+                    <label for="Telefono">Telefono</label><input type="number" name="Telefono">
+                    <br><br>
+
+                </fieldset>
+                <fieldset>
+
+                    <legend>Otros Datos</legend>
+
+                    <input type="radio" name="hm" value="h">Hombre
+                    <input type="radio" name="hm" value="h">Mujeres
+                    <br><br>
+
+                    <input type="checkbox" name="Hobies">Musica
+                    <input type="checkbox" name="Hobies">Juegos
+                    <br><br>
+
+                        Lugar de nacimiento <br>
+
+                        <select name="nacimiento">
+
+                            <option value="España">España</option>
+                            <option value="Portugal">Portugal</option>
+                            <option value="Argentina">Argentina</option>
+                            <option value="Alemania">Alemania</option>
+
+                        </select>
+                        <br><br><br> 
+
+                    <textarea name="Observaciones" id="">Comentarios</textarea>
+                    <br><br>
+                    
+                        
+                    <!-- Botón de enviar -->
+                    <input type="submit" value="Enviar">
+                    <!-- Botón para limpiar el formulario -->
+                    <input type="reset" value="Limpiar">
+                    </form>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </body>
+</html>

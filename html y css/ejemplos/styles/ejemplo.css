@@ -1,0 +1,27 @@
+*{
+    background-color: blue;
+}
+h1 {
+
+    color: aqua;
+    font-size: 300px;   
+}
+
+.navegacion{
+
+    display: flex;
+    flex-direction: row;
+
+}
+ul {
+
+list-style: none;
+
+}
+li a{
+
+    color: white;
+    text-decoration: None;
+    font-size: 34px;
+    padding: 20px;
+}

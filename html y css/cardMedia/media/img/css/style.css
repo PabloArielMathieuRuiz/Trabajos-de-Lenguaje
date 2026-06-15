@@ -1,0 +1,52 @@
+*{
+ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+body{
+    background-color: cyan;
+
+}
+nav{
+    font-size: 1rem;
+    display: flex;
+    margin-left: 5rem;
+    margin-top: 2rem;
+}
+.iconyt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.card{
+    position: relative;
+    width: 450px;
+    height: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+    /*TODO:: poner box shadoes*/
+    margin: 2rem;
+}
+.card .poster::before{
+    content: '';
+    position: absolute;
+    bottom: -180px;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, #1065a6 50%,transparent);
+    z-index: 1;
+}
+.card:hover .poster::before{
+    bottom: 0px;
+
+
+}
